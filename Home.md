@@ -12,3 +12,11 @@ E.g. - ..\Keil_v5\ARM\ARMCC\bin\
 3 Bind mdkversion in the IDE like on the picture (Tools -> Customize Tools Menu)
 
 ![](https://github.com/astand/keil-version/blob/master/wiki/pics/binding.png?raw=true)
+ 
+4 Open your Keil project.
+
+5 Go to : Project - Option for target - User. 
+
+![](https://github.com/astand/keil-version/blob/master/wiki/pics/user.png?raw=true)
+
+6 Now each time when you build your project special config file will update version numbers according to rules that defines by command line parameters - [Command Line Parameters](https://github.com/astand/keil-version/wiki/MDKversion-Command-Line-Parameters)
