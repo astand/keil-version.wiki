@@ -19,3 +19,9 @@ To achieve the functionality you should do a few simple steps:
 6. Now each time when you build your project special config file will update version numbers according to rules that is defined by command line parameters (see [Command Line Parameters](https://github.com/astand/keil-version/wiki/3-Command-line-parameters)). In the build window you will see report information:
 
 ![](https://github.com/astand/keil-version/blob/master/wiki/pics/versionupdated.png)
+
+7. Sometimes Keil cannot to execute mdkversion utility
+
+
+I don't know exact reason of it, but there is similar problem in community with other prebuild/postbuild custom utilities.
+[µVISION: External program fails to execute](http://www.keil.com/support/docs/3700.htm)
