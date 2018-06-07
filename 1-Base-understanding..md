@@ -10,6 +10,6 @@ This utility allows you to control version of your project in the uVision IDE (a
 
 `#define MDKVERSION_BUILD       8`
 
-Each time when you start building your project, utility will update version numbers **based on version strategy** that is defined by [command line parameters](https://github.com/astand/keil-version/wiki/3-Command-line-parameters)
+Each time when you start building your project, utility will update version numbers **based on version strategy** that is defined by [command line parameters](https://github.com/astand/keil-version/wiki/3.-Command-Line-Parameters)
 
 See [next part](https://github.com/astand/keil-version/wiki/2-How-to-use) how to start using utility.
