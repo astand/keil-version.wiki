@@ -14,6 +14,6 @@ To achieve the functionality you should do a few simple steps:
 
 5 Go to : Project - Option for target - User.
 
-
+![](https://github.com/astand/keil-version/blob/master/wiki/pics/user.png?raw=true)
 
 6 Now each time when you build your project special config file will update version numbers according to rules that defines by command line parameters - Command Line Parameters
