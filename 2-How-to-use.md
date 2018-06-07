@@ -8,7 +8,7 @@ To achieve the functionality you should do a few simple steps:
 
 3 Bind mdkversion in the IDE like on the picture (Tools -> Customize Tools Menu)
 
-
+![](https://github.com/astand/keil-version/blob/master/wiki/pics/binding.png?raw=true)
 
 4 Open your Keil project.
 
