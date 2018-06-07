@@ -20,8 +20,9 @@ To achieve the functionality you should do a few simple steps:
 
 ![](https://github.com/astand/keil-version/blob/master/wiki/pics/versionupdated.png)
 
-7. Sometimes Keil cannot to execute mdkversion utility
+7. Sometimes Keil cannot execute mdkversion utility
 
+![](https://github.com/astand/keil-version/blob/master/wiki/pics/processerror.png)
 
 I don't know exact reason of it, but there is similar problem in community with other prebuild/postbuild custom utilities.
 [µVISION: External program fails to execute](http://www.keil.com/support/docs/3700.htm)
