@@ -16,4 +16,4 @@ To achieve the functionality you should do a few simple steps:
 
 ![](https://github.com/astand/keil-version/blob/master/wiki/pics/user.png?raw=true)
 
-6. Now each time when you build your project special config file will update version numbers according to rules that is defined by command line parameters - Command Line Parameters
+6. Now each time when you build your project special config file will update version numbers according to rules that is defined by command line parameters (see [Command Line Parameters](https://github.com/astand/keil-version/wiki/3-Command-line-parameters))
